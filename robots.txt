@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.idaoyuan.cn/sitemap.xml
